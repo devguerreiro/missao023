@@ -9,7 +9,6 @@ const Header = () => {
   const navLinks = [
     { href: "#sobre", label: "Sobre Nós" },
     { href: "#acoes", label: "Nossas Ações" },
-    { href: "#doar", label: "Como Ajudar" },
     { href: "#voluntario", label: "Seja Voluntário" },
   ];
 
@@ -36,7 +35,7 @@ const Header = () => {
 
           <div className="hidden md:block">
             <Button asChild className="rounded-full px-6">
-              <a href="#doar">Quero Ajudar</a>
+              <a href="#voluntario">Seja Voluntário</a>
             </Button>
           </div>
 
@@ -65,8 +64,8 @@ const Header = () => {
                 </a>
               ))}
               <Button asChild className="rounded-full mt-2">
-                <a href="#doar" onClick={() => setIsMenuOpen(false)}>
-                  Quero Ajudar
+                <a href="#voluntario" onClick={() => setIsMenuOpen(false)}>
+                  Seja Voluntário
                 </a>
               </Button>
             </div>

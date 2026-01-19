@@ -78,7 +78,7 @@ const Volunteer = () => {
               </div>
               {/* Floating card */}
               <div className="absolute -bottom-6 -left-6 bg-card text-card-foreground p-6 rounded-2xl shadow-xl max-w-xs">
-                <p className="text-2xl font-bold text-primary mb-1">+50</p>
+                <p className="text-2xl font-bold text-primary mb-1">+15</p>
                 <p className="text-sm text-muted-foreground">
                   Voluntários já fazem parte da nossa família
                 </p>

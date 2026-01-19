@@ -6,25 +6,25 @@ const Actions = () => {
       icon: UtensilsCrossed,
       title: "Distribuição de Alimentos",
       description: "Levamos alimentos e refeições para famílias e pessoas em situação de rua, garantindo que ninguém passe fome.",
-      image: "https://images.unsplash.com/photo-1488521787991-ed7bbaae773c?w=400&h=300&fit=crop",
+      image: "https://images.unsplash.com/photo-1593113598332-cd288d649433?w=400&h=300&fit=crop",
     },
     {
       icon: BookOpen,
       title: "Apoio Espiritual",
       description: "Compartilhamos a palavra de Deus e oferecemos apoio espiritual, levando conforto e esperança.",
-      image: "https://images.unsplash.com/photo-1529070538774-1843cb3265df?w=400&h=300&fit=crop",
+      image: "https://images.unsplash.com/photo-1504052434569-70ad5836ab65?w=400&h=300&fit=crop",
     },
     {
       icon: Heart,
       title: "Acolhimento",
       description: "Acolhemos pessoas em vulnerabilidade com amor e dignidade, oferecendo escuta e cuidado genuíno.",
-      image: "https://images.unsplash.com/photo-1559027615-cd4628902d4a?w=400&h=300&fit=crop",
+      image: "https://images.unsplash.com/photo-1469571486292-0ba58a3f068b?w=400&h=300&fit=crop",
     },
     {
       icon: Home,
       title: "Visitas Comunitárias",
       description: "Realizamos visitas em comunidades carentes, levando doações, palavras de ânimo e assistência.",
-      image: "https://images.unsplash.com/photo-1469571486292-0ba58a3f068b?w=400&h=300&fit=crop",
+      image: "https://images.unsplash.com/photo-1582213782179-e0d53f98f2ca?w=400&h=300&fit=crop",
     },
   ];
 
@@ -42,7 +42,7 @@ const Actions = () => {
         </div>
 
         <div className="grid md:grid-cols-2 gap-8 max-w-5xl mx-auto">
-          {actions.map((action, index) => (
+          {actions.map((action) => (
             <div
               key={action.title}
               className="group bg-card rounded-2xl overflow-hidden border border-border hover:shadow-xl transition-all duration-300"
