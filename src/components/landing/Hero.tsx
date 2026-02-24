@@ -1,6 +1,5 @@
 import { Heart, Users } from "lucide-react";
 import { Button } from "@/components/ui/button";
-import logo from "@/assets/logo-missao023.png";
 
 const Hero = () => {
   return (
@@ -14,9 +13,9 @@ const Hero = () => {
           {/* Logo */}
           <div className="mb-6 md:mb-8 animate-fade-in">
             <img
-              src={logo}
+              src="/logo.png"
               alt="Missão 023"
-              className="w-32 h-32 sm:w-40 sm:h-40 md:w-56 md:h-56 rounded-full object-cover shadow-2xl animate-float ring-4 ring-white/50"
+              className="w-32 h-32 sm:w-40 sm:h-40 md:w-56 md:h-56 rounded-full object-cover shadow-lg animate-float ring-4 ring-primary/50"
             />
           </div>
 
@@ -70,7 +69,7 @@ const Hero = () => {
               asChild
               variant="outline"
               size="lg"
-              className="rounded-full px-6 sm:px-8 text-base sm:text-lg gap-2 border-2"
+              className="rounded-full px-6 sm:px-8 text-base sm:text-lg gap-2 border-2 text-secondary border-secondary hover:text-secondary hover:bg-background/90"
             >
               <a
                 href="https://wa.me/+5547991430377?text=Olá! Quero ser voluntário na Missão 023"

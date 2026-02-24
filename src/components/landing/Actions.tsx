@@ -1,30 +1,39 @@
 import { UtensilsCrossed, BookOpen, Heart, Home } from "lucide-react";
 
+import alimento from "@/assets/alimento.jpeg";
+import apoio from "@/assets/apoio.jpeg";
+import acolhimento from "@/assets/acolhimento.jpeg";
+import visitas from "@/assets/visitas.jpeg";
+
 const Actions = () => {
   const actions = [
     {
       icon: UtensilsCrossed,
       title: "Distribuição de Alimentos",
-      description: "Levamos alimentos e refeições para famílias e pessoas em situação de rua, garantindo que ninguém passe fome.",
-      image: "https://images.unsplash.com/photo-1488521787991-ed7bbaae773c?w=400&h=300&fit=crop",
+      description:
+        "Levamos alimentos e refeições para famílias e pessoas em situação de rua, garantindo que ninguém passe fome.",
+      image: alimento,
     },
     {
       icon: BookOpen,
       title: "Apoio Espiritual",
-      description: "Compartilhamos a palavra de Deus e oferecemos apoio espiritual, levando conforto e esperança.",
-      image: "https://images.unsplash.com/photo-1529070538774-1843cb3265df?w=400&h=300&fit=crop",
+      description:
+        "Compartilhamos a palavra de Deus e oferecemos apoio espiritual, levando conforto e esperança.",
+      image: apoio,
     },
     {
       icon: Heart,
       title: "Acolhimento",
-      description: "Acolhemos pessoas em vulnerabilidade com amor e dignidade, oferecendo escuta e cuidado genuíno.",
-      image: "https://images.unsplash.com/photo-1559027615-cd4628902d4a?w=400&h=300&fit=crop",
+      description:
+        "Acolhemos pessoas em vulnerabilidade com amor e dignidade, oferecendo escuta e cuidado genuíno.",
+      image: acolhimento,
     },
     {
       icon: Home,
       title: "Visitas Comunitárias",
-      description: "Realizamos visitas em comunidades carentes, levando doações, palavras de ânimo e assistência.",
-      image: "https://images.unsplash.com/photo-1509099836639-18ba1795216d?w=400&h=300&fit=crop",
+      description:
+        "Realizamos visitas em comunidades carentes, levando doações, palavras de ânimo e assistência.",
+      image: visitas,
     },
   ];
 
@@ -36,7 +45,7 @@ const Actions = () => {
             Nossas <span className="text-secondary">Ações</span>
           </h2>
           <p className="text-base sm:text-lg text-muted-foreground">
-            Conheça as formas como colocamos o amor de Cristo em prática, 
+            Conheça as formas como colocamos o amor de Cristo em prática,
             transformando vidas e comunidades através de ações concretas.
           </p>
         </div>
@@ -45,9 +54,9 @@ const Actions = () => {
           {actions.map((action) => (
             <div
               key={action.title}
-              className="group bg-card rounded-2xl overflow-hidden border border-border hover:shadow-xl transition-all duration-300"
+              className="group bg-card rounded-2xl overflow-hidden border border-border transition-all duration-300"
             >
-              <div className="relative h-40 sm:h-48 overflow-hidden">
+              <div className="relative h-40 sm:h-60 overflow-hidden">
                 <img
                   src={action.image}
                   alt={action.title}

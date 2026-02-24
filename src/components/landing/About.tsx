@@ -5,21 +5,24 @@ const About = () => {
     {
       icon: Hand,
       title: "Serviço e Acolhimento",
-      description: "Estendemos as mãos para acolher e servir ao próximo com amor e compaixão.",
+      description:
+        "Estendemos as mãos para acolher e servir ao próximo com amor e compaixão.",
       color: "text-primary",
       bgColor: "bg-accent",
     },
     {
       icon: Wheat,
       title: "Provisão e Dignidade",
-      description: "Levamos alimento e cuidado, garantindo dignidade para cada vida que tocamos.",
+      description:
+        "Levamos alimento e cuidado, garantindo dignidade para cada vida que tocamos.",
       color: "text-primary",
       bgColor: "bg-accent",
     },
     {
       icon: Cross,
       title: "Fé e Esperança",
-      description: "Compartilhamos a esperança que encontramos em Cristo, fonte de toda transformação.",
+      description:
+        "Compartilhamos a esperança que encontramos em Cristo, fonte de toda transformação.",
       color: "text-primary",
       bgColor: "bg-accent",
     },
@@ -33,9 +36,10 @@ const About = () => {
             Sobre a <span className="text-primary">Missão 023</span>
           </h2>
           <p className="text-base sm:text-lg text-muted-foreground leading-relaxed">
-            A Missão 023 nasceu com o propósito de manifestar o amor de Cristo de forma prática. 
-            Acreditamos que a fé verdadeira se expressa em ações concretas de cuidado e serviço 
-            ao próximo, especialmente àqueles em situação de vulnerabilidade.
+            A Missão 023 nasceu com o propósito de manifestar o amor de Cristo
+            de forma prática. Acreditamos que a fé verdadeira se expressa em
+            ações concretas de cuidado e serviço ao próximo, especialmente
+            àqueles em situação de vulnerabilidade.
           </p>
         </div>
 
@@ -44,11 +48,15 @@ const About = () => {
           {values.map((value, index) => (
             <div
               key={value.title}
-              className="group p-6 md:p-8 rounded-2xl bg-card border border-border hover:shadow-lg transition-all duration-300 hover:-translate-y-1"
+              className="group p-6 md:p-8 rounded-2xl bg-card border border-border hover:shadow-md transition-all duration-300 hover:-translate-y-1"
               style={{ animationDelay: `${index * 0.1}s` }}
             >
-              <div className={`w-14 h-14 md:w-16 md:h-16 ${value.bgColor} rounded-2xl flex items-center justify-center mb-4 md:mb-6 group-hover:scale-110 transition-transform`}>
-                <value.icon className={`w-7 h-7 md:w-8 md:h-8 ${value.color}`} />
+              <div
+                className={`w-14 h-14 md:w-16 md:h-16 ${value.bgColor} rounded-2xl flex items-center justify-center mb-4 md:mb-6 group-hover:scale-110 transition-transform`}
+              >
+                <value.icon
+                  className={`w-7 h-7 md:w-8 md:h-8 ${value.color}`}
+                />
               </div>
               <h3 className="text-lg md:text-xl font-bold text-foreground mb-2 md:mb-3">
                 {value.title}

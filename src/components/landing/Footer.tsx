@@ -1,5 +1,4 @@
 import { Instagram, MapPin, Heart, ExternalLink } from "lucide-react";
-import logo from "@/assets/logo-missao023.png";
 
 const Footer = () => {
   const currentYear = new Date().getFullYear();
@@ -13,9 +12,9 @@ const Footer = () => {
           <div className="sm:col-span-2 lg:col-span-1">
             <div className="flex items-center gap-3 mb-4">
               <img
-                src={logo}
+                src="/logo.png"
                 alt="Missão 023"
-                className="h-14 w-14 rounded-full object-cover ring-2 ring-primary/30"
+                className="h-14 w-14 rounded-full object-cover ring-2 ring-primary/50"
               />
               <span className="font-bold text-xl">Missão 023</span>
             </div>

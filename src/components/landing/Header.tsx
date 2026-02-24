@@ -1,7 +1,6 @@
 import { useState } from "react";
 import { Menu, X } from "lucide-react";
 import { Button } from "@/components/ui/button";
-import logo from "@/assets/logo-missao023.png";
 
 const Header = () => {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
@@ -17,7 +16,11 @@ const Header = () => {
       <div className="container mx-auto px-4">
         <div className="flex items-center justify-between h-16 md:h-20">
           <a href="#" className="flex items-center gap-2">
-            <img src={logo} alt="Missão 023" className="h-12 md:h-14 w-12 md:w-14 rounded-full object-cover" />
+            <img
+              src="/logo.png"
+              alt="Missão 023"
+              className="h-12 md:h-14 w-12 md:w-14 rounded-full object-cover"
+            />
           </a>
 
           {/* Desktop Navigation */}
