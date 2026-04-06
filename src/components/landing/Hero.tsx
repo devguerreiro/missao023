@@ -10,15 +10,6 @@ const Hero = () => {
 
       <div className="container mx-auto px-4 relative z-10">
         <div className="flex flex-col items-center text-center max-w-4xl mx-auto">
-          {/* Logo */}
-          <div className="mb-6 md:mb-8 animate-fade-in">
-            <img
-              src="/logo.png"
-              alt="Missão 023"
-              className="w-32 h-32 sm:w-40 sm:h-40 md:w-56 md:h-56 rounded-full object-cover shadow-lg animate-float ring-4 ring-primary/50"
-            />
-          </div>
-
           {/* Slogan */}
           <p
             className="text-primary font-semibold text-lg md:text-xl mb-4 animate-fade-in"
